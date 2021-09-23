@@ -3,6 +3,11 @@
 <br/>
 <br/>
 
+# Welcome to the TTUGDSC Website Wiki
+
+### Table of Contents
+- [Welcome to the TTUGDSC Website Wiki](#welcome-to-the-ttugdsc-website-wiki)
+    - [Table of Contents](#table-of-contents)
 - [How Can I Contribute?](#how-can-i-contribute)
 - [What Do I Need to Know?](#what-do-i-need-to-know)
 - [Where Can I Find Documentation?](#where-can-i-find-documentation)
