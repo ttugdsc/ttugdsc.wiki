@@ -3,9 +3,11 @@
 <br/>
 <br/>
 
-1. [How Can I Contribute?](#How-Can-I-Contribute)
-2. [What Do I Need to Know?](#What-Do-I-Need-to-Know)
-3. [Where Can I Find Documentation?](#Where-Can-I-Find-Documentation)
+- [How Can I Contribute?](#how-can-i-contribute)
+- [What Do I Need to Know?](#what-do-i-need-to-know)
+- [Where Can I Find Documentation?](#where-can-i-find-documentation)
+    - [Framework Documentation](#framework-documentation)
+    - [Project Specific Documentation](#project-specific-documentation)
 
 # How Can I Contribute?
 
@@ -21,3 +23,13 @@ After you're ready, go off and [make your own](https://github.com/ttugdsc/ttugds
 
 # What Do I Need to Know?
 # Where Can I Find Documentation?
+
+Documentation is a cornerstone of the developer experience. Without it we'd have no consistency across our projects and pages. Its also important that we'll be using ESLint to lint (clean up) the code in our project. Because this isn't a standard project you can [follow this guide](https://mannes.tech/gridsome-eslint/).
+
+### Framework Documentation
+- [Vue.js](https://vuejs.org/v2/guide/)
+- [Gridsome](https://gridsome.org/docs/)
+
+### Project Specific Documentation
+- [Styling and Page Creation](https://github.com/ttugdsc/ttugdsc/wiki/CSS-and-Page-Creation-Documentation)
+- [Adding ESLint](https://mannes.tech/gridsome-eslint/)
